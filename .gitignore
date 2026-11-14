@@ -3,3 +3,14 @@ node_modules
 package-lock.json
 .idea
 .env
+*.tgz
+*.tsbuildinfo
+.DS_Store
+/test.ts
+
+# Documentation build output
+docs/node_modules
+docs/dist
+docs/.astro/
+docs/.wrangler/
+docs/src/content/docs/api/

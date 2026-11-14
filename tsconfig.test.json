@@ -1,0 +1,17 @@
+{
+    "extends": "./tsconfig.json",
+    "include": [
+        "src/**/*",
+        "test/**/*",
+        "examples/**/*",
+        "vitest.config.ts",
+        "tsdown.config.ts"
+    ],
+    "compilerOptions": {
+        "noEmit": true,
+        "rootDir": ".",
+        "types": [
+            "node"
+        ]
+    }
+}
