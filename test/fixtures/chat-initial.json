@@ -1,0 +1,378 @@
+{
+  "responseContext": {
+    "visitorData": "VISITOR_DATA_FIXTURE"
+  },
+  "continuationContents": {
+    "liveChatContinuation": {
+      "continuations": [
+        {
+          "invalidationContinuationData": {
+            "timeoutMs": 10000,
+            "continuation": "0ofMyAObAhpeQ2lrcUp3b1lWVU5UU2pSbmExWkROazV5ZGtsSk9IVnRlblJtTUU5M0VnczBkRFJCVVRFMWVXb3hUUm9UNnFqZHVRRU5DZ3MwZERSQlVURTFlV294VFNBQk1BQSUzRCiLgtH118eYAzAAQAJKdQgBGAAgAEoIEAAYACAAMABQxKScl9jHmANYA3gAogEAqgEMEAAaACIAKgQIABAAsAEAwAEAyAHEpJyX2MeYA-IBDAiMgejYBhDFxuPPA-gBAPgBAIgCAJACAJoCDAiMgejYBhDFxuPPA9gCAOICAIgDALgDAVCJh_b118eYA1jsqdqjjrmYA4IBBggEGAEwAIgBAKAB7s-el9jHmAOyAQC6AQIICtABioHo2AY%3D"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "addChatItemAction": {
+            "item": {
+              "liveChatTextMessageRenderer": {
+                "message": {
+                  "runs": [
+                    {
+                      "text": "fixture message 1 "
+                    },
+                    {
+                      "emoji": {
+                        "emojiId": "🎄",
+                        "shortcuts": [
+                          ":christmas_tree:"
+                        ],
+                        "image": {
+                          "thumbnails": [
+                            {
+                              "url": "https://fonts.gstatic.com/fixture.svg"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                "authorName": {
+                  "simpleText": "@viewer1"
+                },
+                "authorPhoto": {
+                  "thumbnails": [
+                    {
+                      "url": "https://yt4.ggpht.com/fixture=s32",
+                      "width": 32,
+                      "height": 32
+                    }
+                  ]
+                },
+                "id": "ChwKGkNON1EtZV9XeDVnREZjVGxjZ2tkaGV3RVJR",
+                "timestampUsec": "1796865838183050",
+                "authorExternalChannelId": "UC0000000000000000000001"
+              }
+            },
+            "clientId": "CN7Q-e_Wx5gDFcTlcgkdhewERQ"
+          }
+        },
+        {
+          "addChatItemAction": {
+            "item": {
+              "liveChatTextMessageRenderer": {
+                "message": {
+                  "runs": [
+                    {
+                      "text": "fixture message 2 "
+                    },
+                    {
+                      "emoji": {
+                        "emojiId": "🎄",
+                        "shortcuts": [
+                          ":christmas_tree:"
+                        ],
+                        "image": {
+                          "thumbnails": [
+                            {
+                              "url": "https://fonts.gstatic.com/fixture.svg"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                "authorName": {
+                  "simpleText": "@viewer2"
+                },
+                "authorPhoto": {
+                  "thumbnails": [
+                    {
+                      "url": "https://yt4.ggpht.com/fixture=s32",
+                      "width": 32,
+                      "height": 32
+                    }
+                  ]
+                },
+                "id": "ChwKGkNQaVBzUDNXeDVnREZaTk1xd0lkcVgwUmt3",
+                "timestampUsec": "1796865866346033",
+                "authorExternalChannelId": "UC0000000000000000000002"
+              }
+            },
+            "clientId": "CPiPsP3Wx5gDFZNMqwIdqX0Rkw"
+          }
+        },
+        {
+          "addChatItemAction": {
+            "item": {
+              "liveChatTextMessageRenderer": {
+                "message": {
+                  "runs": [
+                    {
+                      "text": "fixture message 3 "
+                    },
+                    {
+                      "emoji": {
+                        "emojiId": "🎄",
+                        "shortcuts": [
+                          ":christmas_tree:"
+                        ],
+                        "image": {
+                          "thumbnails": [
+                            {
+                              "url": "https://fonts.gstatic.com/fixture.svg"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                "authorName": {
+                  "simpleText": "@viewer3"
+                },
+                "authorPhoto": {
+                  "thumbnails": [
+                    {
+                      "url": "https://yt4.ggpht.com/fixture=s32",
+                      "width": 32,
+                      "height": 32
+                    }
+                  ]
+                },
+                "id": "ChwKGkNOX196WWZYeDVnREZWcm41d01kTGZrT1J3",
+                "timestampUsec": "1796865887799099",
+                "authorExternalChannelId": "UC0000000000000000000003"
+              }
+            },
+            "clientId": "CN__zYfXx5gDFVrn5wMdLfkORw"
+          }
+        },
+        {
+          "addChatItemAction": {
+            "item": {
+              "liveChatTextMessageRenderer": {
+                "message": {
+                  "runs": [
+                    {
+                      "text": "fixture message 4 "
+                    },
+                    {
+                      "emoji": {
+                        "emojiId": "🎄",
+                        "shortcuts": [
+                          ":christmas_tree:"
+                        ],
+                        "image": {
+                          "thumbnails": [
+                            {
+                              "url": "https://fonts.gstatic.com/fixture.svg"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                "authorName": {
+                  "simpleText": "@viewer2"
+                },
+                "authorPhoto": {
+                  "thumbnails": [
+                    {
+                      "url": "https://yt4.ggpht.com/fixture=s32",
+                      "width": 32,
+                      "height": 32
+                    }
+                  ]
+                },
+                "id": "ChwKGkNNNlQ2S3pYeDVnREZUQXYxZ0FkNlZvd3VR",
+                "timestampUsec": "1796865965823206",
+                "authorExternalChannelId": "UC0000000000000000000002"
+              }
+            },
+            "clientId": "CM6T6KzXx5gDFTAv1gAd6VowuQ"
+          }
+        },
+        {
+          "addChatItemAction": {
+            "item": {
+              "liveChatTextMessageRenderer": {
+                "message": {
+                  "runs": [
+                    {
+                      "text": "fixture message 5 "
+                    },
+                    {
+                      "emoji": {
+                        "emojiId": "🎄",
+                        "shortcuts": [
+                          ":christmas_tree:"
+                        ],
+                        "image": {
+                          "thumbnails": [
+                            {
+                              "url": "https://fonts.gstatic.com/fixture.svg"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                "authorName": {
+                  "simpleText": "@viewer4"
+                },
+                "authorPhoto": {
+                  "thumbnails": [
+                    {
+                      "url": "https://yt4.ggpht.com/fixture=s32",
+                      "width": 32,
+                      "height": 32
+                    }
+                  ]
+                },
+                "id": "ChwKGkNLeTRwT3ZYeDVnREZmZldQd1FkVjdzMFZ3",
+                "timestampUsec": "1796866096832462",
+                "authorExternalChannelId": "UC0000000000000000000004"
+              }
+            },
+            "clientId": "CKy4pOvXx5gDFffWPwQdV7s0Vw"
+          }
+        },
+        {
+          "addChatItemAction": {
+            "item": {
+              "liveChatViewerEngagementMessageRenderer": {
+                "id": "CjEKL0NPTU1VTklUWV9HVUlERUxJTkVTX1ZFTTIwMjYvMTIvMDktMTc6Mjk6NDkuMDEw",
+                "timestampUsec": "1796866189010901",
+                "icon": {
+                  "iconType": "YOUTUBE_ROUND"
+                },
+                "message": {
+                  "runs": [
+                    {
+                      "text": "Welcome to live chat! Remember to guard your privacy and abide by our community guidelines."
+                    }
+                  ]
+                },
+                "actionButton": {
+                  "buttonRenderer": {
+                    "style": "STYLE_BLUE_TEXT",
+                    "size": "SIZE_DEFAULT",
+                    "isDisabled": false,
+                    "text": {
+                      "simpleText": "Learn more"
+                    },
+                    "navigationEndpoint": {
+                      "commandMetadata": {
+                        "webCommandMetadata": {
+                          "url": "//support.google.com/youtube/answer/2853856?hl=en#safe",
+                          "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                          "rootVe": 83769
+                        }
+                      },
+                      "urlEndpoint": {
+                        "url": "//support.google.com/youtube/answer/2853856?hl=en#safe",
+                        "target": "TARGET_NEW_WINDOW"
+                      }
+                    },
+                    "accessibilityData": {
+                      "accessibilityData": {
+                        "label": "Welcome to live chat! Remember to guard your privacy and abide by our community guidelines. Learn more"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": {
+        "liveChatHeaderRenderer": {
+          "viewSelector": {
+            "sortFilterSubMenuRenderer": {
+              "subMenuItems": [
+                {
+                  "title": "Top chat",
+                  "selected": true,
+                  "continuation": {
+                    "reloadContinuationData": {
+                      "continuation": "0ofMyAPrARpeQ2lrcUp3b1lWVU5UU2pSbmExWkROazV5ZGtsSk9IVnRlblJtTUU5M0VnczBkRFJCVVRFMWVXb3hUUm9UNnFqZHVRRU5DZ3MwZERSQlVURTFlV294VFNBQk1BQSUzRDABSnUIARgAIABKCBAAGAAgADAAUMSknJfYx5gDWAN4AKIBAKoBDBAAGgAiACoECAAQALABAMABAMgBxKScl9jHmAPiAQwIjIHo2AYQxcbjzwPoAQD4AQCIAgCQAgCaAgwIjIHo2AYQxcbjzwPYAgDiAgCIAwC4AwGCAQwIBBgBIAAoATAAOACoAQE%3D"
+                    }
+                  }
+                },
+                {
+                  "title": "Live chat",
+                  "selected": false,
+                  "continuation": {
+                    "reloadContinuationData": {
+                      "continuation": "0ofMyAPrARpeQ2lrcUp3b1lWVU5UU2pSbmExWkROazV5ZGtsSk9IVnRlblJtTUU5M0VnczBkRFJCVVRFMWVXb3hUUm9UNnFqZHVRRU5DZ3MwZERSQlVURTFlV294VFNBQk1BQSUzRDABSnUIARgAIABKCBAAGAAgADAAUMSknJfYx5gDWAN4AKIBAKoBDBAAGgAiACoECAAQALABAMABAMgBxKScl9jHmAPiAQwIjIHo2AYQxcbjzwPoAQD4AQCIAgCQAgCaAgwIjIHo2AYQxcbjzwPYAgDiAgCIAwC4AwGCAQwIARgBIAAoATAAOACoAQE%3D"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "frameworkUpdates": {
+    "entityBatchUpdate": {
+      "mutations": [
+        {
+          "entityKey": "EiV5b3V0dWJlL2FwcC9lbW9qaV9mb3VudGFpbl9lbnRpdHlfa2V5IIkDKAE%3D",
+          "type": "ENTITY_MUTATION_TYPE_REPLACE",
+          "payload": {
+            "emojiFountainDataEntity": {
+              "key": "EiV5b3V0dWJlL2FwcC9lbW9qaV9mb3VudGFpbl9lbnRpdHlfa2V5IIkDKAE%3D",
+              "reactionBuckets": [
+                {
+                  "totalReactions": 0,
+                  "duration": {
+                    "seconds": "1"
+                  },
+                  "intensityScore": 1
+                },
+                {
+                  "totalReactions": 0,
+                  "duration": {
+                    "seconds": "1"
+                  },
+                  "intensityScore": 1
+                },
+                {
+                  "totalReactions": 0,
+                  "duration": {
+                    "seconds": "1"
+                  },
+                  "intensityScore": 1
+                },
+                {
+                  "totalReactions": 0,
+                  "duration": {
+                    "seconds": "1"
+                  },
+                  "intensityScore": 1
+                },
+                {
+                  "totalReactions": 0,
+                  "duration": {
+                    "seconds": "1"
+                  },
+                  "intensityScore": 1
+                }
+              ],
+              "updateTimeUsec": "1796866189010813"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

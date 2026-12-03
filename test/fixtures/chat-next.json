@@ -1,0 +1,65 @@
+{
+  "responseContext": {
+    "visitorData": "VISITOR_DATA_FIXTURE"
+  },
+  "continuationContents": {
+    "liveChatContinuation": {
+      "continuations": [
+        {
+          "invalidationContinuationData": {
+            "timeoutMs": 10000,
+            "continuation": "0ofMyAOeAhpeQ2lrcUp3b1lWVU5UU2pSbmExWkROazV5ZGtsSk9IVnRlblJtTUU5M0VnczBkRFJCVVRFMWVXb3hUUm9UNnFqZHVRRU5DZ3MwZERSQlVURTFlV294VFNBQk1BQSUzRCjLkPaX2MeYAzAAQAJKeAgBGAAgAEoIEAAYACAAMABQxKScl9jHmANYA3gAogEAqgEMEAAaACIAKgQIABAAsAEAwAEAyAHEpJyX2MeYA-IBDAiMgejYBhDFxuPPA-gBAPgBAIgCAJACAJoCDAiMgejYBhDFxuPPA9gCAOICAIgDALgDAdADAVDYkKqY2MeYA1jsqdqjjrmYA4IBBggEGAEwAIgBAKABl-fcmdjHmAOyAQC6AQIICtABioHo2AY%3D"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "addChatItemAction": {
+            "item": {
+              "liveChatTextMessageRenderer": {
+                "message": {
+                  "runs": [
+                    {
+                      "text": "fixture message 1 "
+                    },
+                    {
+                      "emoji": {
+                        "emojiId": "🎄",
+                        "shortcuts": [
+                          ":christmas_tree:"
+                        ],
+                        "image": {
+                          "thumbnails": [
+                            {
+                              "url": "https://fonts.gstatic.com/fixture.svg"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                },
+                "authorName": {
+                  "simpleText": "@viewer5"
+                },
+                "authorPhoto": {
+                  "thumbnails": [
+                    {
+                      "url": "https://yt4.ggpht.com/fixture=s32",
+                      "width": 32,
+                      "height": 32
+                    }
+                  ]
+                },
+                "id": "ChwKGkNLcUk5cGZZeDVnREZUYkx3Z1FkdlRNa25B",
+                "timestampUsec": "1796866190444619",
+                "authorExternalChannelId": "UC0000000000000000000005"
+              }
+            },
+            "clientId": "CKqI9pfYx5gDFTbLwgQdvTMknA"
+          }
+        }
+      ]
+    }
+  }
+}
