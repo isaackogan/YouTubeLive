@@ -12,4 +12,4 @@ shapes YouTube actually sends.
 
 Each page keeps only its three data blobs (`ytcfg`, `ytInitialPlayerResponse`, `ytInitialData`), and
 each blob only the fields the library reads. Viewer names, channel IDs, photos and message text are
-replaced, and so are the visitor token and IP address YouTube writes into the page.
+replaced, and so are the visitor token, IP address and web API key YouTube writes into the page.
