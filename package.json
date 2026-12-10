@@ -1,6 +1,6 @@
 {
   "name": "youtube-live",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "YouTube LIVE chat API for Node.js: live checks and real-time chat, Super Chat, membership, gift and reaction events from any YouTube livestream, with no API key or login.",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
