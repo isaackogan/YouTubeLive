@@ -16,13 +16,13 @@ This is an unofficial reverse-engineering project. It reads the internal API tha
 ## Install
 
 ```sh
-npm install youtubelive
+npm install youtube-live
 ```
 
 ## Check whether a channel is live
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -40,7 +40,7 @@ if (await connection.fetchIsLive()) {
 Save this as `chat.mjs`, replace `@LofiGirl` with a channel that is live, and run `node chat.mjs`.
 
 ```ts
-import { ChatEvent, ControlEvent, getMessageText, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, ControlEvent, getMessageText, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -81,7 +81,7 @@ The constructor accepts a handle with or without `@`, a channel ID (`UC…`), a 
 Every event hands you the object YouTube sent, untouched. Text is a list of runs rather than a string, so use `getMessageText()` to flatten it. Most fields are optional: use optional chaining. The fields this library knows about are typed; anything else YouTube includes is still on the object.
 
 ```ts
-import { ChatEvent, getAuthorRoles, getMessageText, getTimestampDate, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getAuthorRoles, getMessageText, getTimestampDate, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 

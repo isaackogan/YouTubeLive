@@ -125,7 +125,7 @@ jobs:
                     if git diff --cached --quiet; then
                       echo "No release-related changes to commit (version already at ${{ steps.version.outputs.version }})"
                     else
-                      git commit -m "chore: release youtubelive v${{ steps.version.outputs.version }} [skip ci]"
+                      git commit -m "chore: release youtube-live v${{ steps.version.outputs.version }} [skip ci]"
                       git push
                     fi
 
@@ -142,4 +142,4 @@ jobs:
                     fi
 
             -   name: Summary
-                run: echo "### Published youtubelive@${{ steps.version.outputs.version }} under dist-tag \`${{ steps.version.outputs.tag }}\`" >> $GITHUB_STEP_SUMMARY
+                run: echo "### Published youtube-live@${{ steps.version.outputs.version }} under dist-tag \`${{ steps.version.outputs.tag }}\`" >> $GITHUB_STEP_SUMMARY

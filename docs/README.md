@@ -1,6 +1,6 @@
 # Documentation
 
-The site uses Astro Starlight, TypeDoc, and Starlight Links Validator. Its dependencies are isolated from the published `youtubelive` package.
+The site uses Astro Starlight, TypeDoc, and Starlight Links Validator. Its dependencies are isolated from the published `youtube-live` package.
 
 Use Node.js 22.22 or newer and pnpm 10.34.2. From the repository root:
 

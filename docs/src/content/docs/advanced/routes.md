@@ -24,7 +24,7 @@ Each request the library makes is a route: an async function that takes one argu
 Routes need a `YouTubeHttpClient`. Take the one from a connection, or build your own:
 
 ```ts
-import { getWebConfig, RouteConfig, validateAndNormalizeChannel, YouTubeHttpClient } from 'youtubelive';
+import { getWebConfig, RouteConfig, validateAndNormalizeChannel, YouTubeHttpClient } from 'youtube-live';
 
 const webClient = new YouTubeHttpClient(getWebConfig());
 
@@ -50,7 +50,7 @@ This is all a connection does, without the loop.
 Assign a function with the same signature. Wrapping the original is the usual shape:
 
 ```ts
-import { RouteConfig } from 'youtubelive';
+import { RouteConfig } from 'youtube-live';
 
 const fetchLiveChat = RouteConfig.fetchLiveChat;
 
@@ -75,8 +75,8 @@ Things a replacement is good for:
 The two composites read the routes they are built from through the registry as well. Replacing `fetchLivePage` changes what `fetchLiveInfoComposite` and `fetchIsLiveComposite` do, and so what `connect()` and `fetchIsLive()` do. To cover both the live page and the watch page with one replacement, replace `fetchLiveInfoComposite`:
 
 ```ts
-import { RouteConfig } from 'youtubelive';
-import type { LiveInfo } from 'youtubelive';
+import { RouteConfig } from 'youtube-live';
+import type { LiveInfo } from 'youtube-live';
 
 const cache = new Map<string, { at: number, liveInfo: LiveInfo }>();
 const fetchLiveInfo = RouteConfig.fetchLiveInfoComposite;

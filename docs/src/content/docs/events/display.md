@@ -30,7 +30,7 @@ Observed for a poll, shortened:
 ```
 
 ```ts
-import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -75,7 +75,7 @@ A ticker repeats an event that already arrived as a chat item. Do not total paid
 | `pollToUpdate.pollRenderer.choices[].votePercentage.simpleText` | The share as displayed: `31%`. |
 
 ```ts
-import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 

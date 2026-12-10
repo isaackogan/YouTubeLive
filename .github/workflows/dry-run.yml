@@ -71,4 +71,4 @@ jobs:
         run: npm pack --dry-run
 
       - name: Summary
-        run: echo "### Dry-run completed for youtubelive@${{ steps.version.outputs.version }}" >> $GITHUB_STEP_SUMMARY
+        run: echo "### Dry-run completed for youtube-live@${{ steps.version.outputs.version }}" >> $GITHUB_STEP_SUMMARY

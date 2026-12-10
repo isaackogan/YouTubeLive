@@ -16,7 +16,7 @@ Money reaches a YouTube stream in five ways, each with its own event. See [monet
 | Sent a gift | `ChatEvent.GIFT` |
 
 ```ts
-import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 

@@ -59,7 +59,7 @@ The notice can describe the chat's current mode. One observed read: "Subscribers
 | `updateTimeUsec` | When the update was produced. |
 
 ```ts
-import { ChatEvent, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 const totals = new Map<string, number>();

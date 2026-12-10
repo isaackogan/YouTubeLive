@@ -162,7 +162,7 @@ try {
         noEmit: true,
         rootDir: root,
         baseUrl: root,
-        paths: { ...compilerOptions.paths, 'youtubelive': ['src/index.ts'] },
+        paths: { ...compilerOptions.paths, 'youtube-live': ['src/index.ts'] },
     });
     const diagnostics = ts.getPreEmitDiagnostics(program);
     if (diagnostics.length) {

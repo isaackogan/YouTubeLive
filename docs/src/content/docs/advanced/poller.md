@@ -10,7 +10,7 @@ sidebar:
 Use it directly when you already have a token and want the responses without the event sorting.
 
 ```ts
-import { getWebConfig, LiveChatPoller, RouteConfig, validateAndNormalizeChannel, YouTubeHttpClient } from 'youtubelive';
+import { getWebConfig, LiveChatPoller, RouteConfig, validateAndNormalizeChannel, YouTubeHttpClient } from 'youtube-live';
 
 const webClient = new YouTubeHttpClient(getWebConfig());
 const liveInfo = await RouteConfig.fetchLivePage({ webClient, channel: validateAndNormalizeChannel('@LofiGirl') });
@@ -68,7 +68,7 @@ The first batch is returned rather than emitted so that a caller can decide what
 The token on the page opens "Top chat". To read every message, take the `live` token from the first response's `feeds` and start a poller with that instead. This is what a connection does for `chatMode: 'live'`:
 
 ```ts
-import { getWebConfig, LiveChatPoller, RouteConfig, YouTubeHttpClient } from 'youtubelive';
+import { getWebConfig, LiveChatPoller, RouteConfig, YouTubeHttpClient } from 'youtube-live';
 
 async function startOnLiveFeed(webClient: YouTubeHttpClient, pageToken: string): Promise<LiveChatPoller> {
     const opened = await RouteConfig.fetchLiveChat({ webClient, continuation: pageToken });

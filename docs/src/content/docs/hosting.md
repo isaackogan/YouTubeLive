@@ -9,7 +9,7 @@ The site is deployed to Cloudflare Workers as static assets and served at `https
 
 ```jsonc
 {
-  "name": "youtubelive-docs",
+  "name": "youtube-live-docs",
   "compatibility_date": "2026-10-19",
   "assets": {
     "directory": "./dist",

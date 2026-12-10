@@ -3,7 +3,7 @@ title: Migration
 description: Move code written for YouTubeLive 0.0.x to the 1.0 API.
 ---
 
-Version 1.0 is a rewrite. Versions 0.0.1 and 0.0.2 were only ever installed from the Git repository; 1.0 is the first release on npm, under the same name, `youtubelive`.
+Version 1.0 is a rewrite. Versions 0.0.1 and 0.0.2 were only ever installed from the Git repository; 1.0 is the first release on npm, under the same name, `youtube-live`.
 
 ## What changed
 
@@ -48,7 +48,7 @@ await client.start(false);
 The same in 1.0:
 
 ```ts
-import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('LofiGirl');
 

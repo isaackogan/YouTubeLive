@@ -8,7 +8,7 @@ A live check is one request for the channel's live page. It does not open the ch
 ## fetchIsLive
 
 ```ts
-import { UserNotFoundError, YouTubeLiveConnection } from 'youtubelive';
+import { UserNotFoundError, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -40,7 +40,7 @@ A missing channel rejects instead of resolving `false`, so "offline" and "no suc
 `fetchLiveInfo()` makes the same request and resolves everything the page says, as a `LiveInfo`:
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 const liveInfo = await connection.fetchLiveInfo();
@@ -77,7 +77,7 @@ The result is also kept on `connection.liveInfo` until the next fetch or a disco
 A channel can run more than one stream at a time; its live page shows one of them. To check a specific stream, give its ID to either method, or construct the connection from a video URL:
 
 ```ts
-import { VideoUnavailableError, YouTubeLiveConnection } from 'youtubelive';
+import { VideoUnavailableError, YouTubeLiveConnection } from 'youtube-live';
 
 const byChannel = new YouTubeLiveConnection('@LofiGirl');
 console.log(await byChannel.fetchIsLive('4t4AQ15yj1M'));
@@ -99,7 +99,7 @@ A regular upload and a finished stream resolve `false`. A video that does not ex
 `waitUntilLive(seconds, abortSignal)` checks every `seconds` seconds and resolves once the channel is live. The interval defaults to 60 and cannot go below 10.
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 const giveUp = AbortSignal.timeout(6 * 60 * 60 * 1000);

@@ -22,7 +22,7 @@ export type RouteRegistry = {
  * Global route registry. Call sites should read handlers from here (e.g. RouteConfig.fetchLiveChat(...))
  * rather than importing the route functions directly, so downstream consumers can swap implementations:
  *
- *   import { RouteConfig } from 'youtubelive';
+ *   import { RouteConfig } from 'youtube-live';
  *   RouteConfig.fetchLiveChat = async ({ webClient, continuation }) => { ... };
  *
  * The composite routes read the routes they are built from through this registry too, so replacing

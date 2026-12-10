@@ -13,7 +13,7 @@ Server-Sent Events fit a chat feed well: one direction, automatic reconnects in 
 
 ```ts
 import http from 'node:http';
-import { ChatEvent, getAuthorRoles, getMessageText, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getAuthorRoles, getMessageText, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl', { processInitialData: false });
 const clients = new Set<http.ServerResponse>();

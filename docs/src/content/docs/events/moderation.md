@@ -32,7 +32,7 @@ Two chat actions produce it: `removeChatItemByAuthorAction` (observed) and `mark
 The event does not say whether the author was timed out or banned, for how long, or by whom.
 
 ```ts
-import { ChatEvent, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 const messages = new Map<string, { authorChannelId?: string }>();

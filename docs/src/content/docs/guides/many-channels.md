@@ -8,7 +8,7 @@ sidebar:
 One `YouTubeLiveConnection` reads one channel. To follow a list, keep one connection per channel and let each run its own loop: wait until live, connect, wait for the end, repeat.
 
 ```ts
-import { ChatEvent, ControlEvent, getMessageText, UserNotFoundError, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, ControlEvent, getMessageText, UserNotFoundError, YouTubeLiveConnection } from 'youtube-live';
 
 async function follow(channel: string, signal: AbortSignal): Promise<void> {
     const connection = new YouTubeLiveConnection(channel);

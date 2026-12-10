@@ -17,7 +17,7 @@ YouTube's chat has no socket to hold open. A connection is a loop of requests: e
 From then on the chat poller asks again every `pollIntervalMs` milliseconds.
 
 ```ts
-import { ChatUnavailableError, UserNotFoundError, UserOfflineError, YouTubeLiveConnection } from 'youtubelive';
+import { ChatUnavailableError, UserNotFoundError, UserOfflineError, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -67,7 +67,7 @@ A single failed request does not end the connection. It emits `ControlEvent.ERRO
 Nothing reconnects on its own. After a `failed` disconnect, wait for the channel to be live and connect again:
 
 ```ts
-import { ControlEvent, YouTubeLiveConnection } from 'youtubelive';
+import { ControlEvent, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 

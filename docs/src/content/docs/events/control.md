@@ -12,7 +12,7 @@ Control events describe the connection rather than the chat. `ChatEvent.STREAM_E
 `ControlEvent.CONNECTED` (`connected`) fires once per successful `connect()`, with the connection state.
 
 ```ts
-import { ControlEvent, YouTubeLiveConnection } from 'youtubelive';
+import { ControlEvent, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -74,7 +74,7 @@ Use it to record a stream for later replay, or to read parts of the response the
 Each action is an object with one meaningful key naming its kind:
 
 ```ts
-import { ControlEvent, YouTubeLiveConnection } from 'youtubelive';
+import { ControlEvent, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 const counts = new Map<string, number>();
@@ -97,7 +97,7 @@ This is the place to handle a kind of action the library does not name yet. If y
 This event is inferred, and has not been observed on a real stream by this project. If a stream ends and the chat instead starts failing, the connection disconnects with reason `failed` after `maxPollFailures` attempts. Handle both when deciding that a stream is over:
 
 ```ts
-import { ControlEvent, YouTubeLiveConnection } from 'youtubelive';
+import { ControlEvent, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 

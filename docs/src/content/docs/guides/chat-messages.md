@@ -8,7 +8,7 @@ sidebar:
 `ChatEvent.CHAT` passes a `ChatMessage`: the object YouTube's own chat window renders, untouched.
 
 ```ts
-import { ChatEvent, getAuthorRoles, getMessageText, getTimestampDate, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getAuthorRoles, getMessageText, getTimestampDate, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -48,7 +48,7 @@ A message is not a string. `getMessageText()` joins its runs:
 To render emoji as images instead, walk the runs yourself:
 
 ```ts
-import type { ChatMessage } from 'youtubelive';
+import type { ChatMessage } from 'youtube-live';
 
 function toHtml(message: ChatMessage): string {
     return (message.message?.runs ?? []).map((run) => {
@@ -78,7 +78,7 @@ YouTube offers viewers "Top chat" and "Live chat". The default `chatMode: 'live'
 A connection opens with the chat's recent messages. After a reconnect those can include messages you already handled. Remember recent IDs:
 
 ```ts
-import { ChatEvent, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 const seen = new Set<string>();

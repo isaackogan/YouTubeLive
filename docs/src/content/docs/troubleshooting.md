@@ -27,7 +27,7 @@ import {
     UserNotFoundError,
     UserOfflineError,
     YouTubeLiveConnection
-} from 'youtubelive';
+} from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -51,7 +51,7 @@ In some regions YouTube redirects a new visitor to `consent.youtube.com`. The li
 Take a `SOCS` cookie from a browser that has answered the notice in that region and set it as the default:
 
 ```ts
-import { getWebConfig, YouTubeLiveConnection } from 'youtubelive';
+import { getWebConfig, YouTubeLiveConnection } from 'youtube-live';
 
 const headers = getWebConfig().DEFAULT_HTTP_CLIENT_HEADERS;
 
@@ -79,7 +79,7 @@ A block can also arrive as a normal-looking page that asks you to confirm you ar
 Either YouTube served a block or challenge page, or it changed how its pages embed their data. To tell which, look at what came back:
 
 ```ts
-import { getWebConfig, YouTubeHttpClient } from 'youtubelive';
+import { getWebConfig, YouTubeHttpClient } from 'youtube-live';
 
 const webClient = new YouTubeHttpClient(getWebConfig());
 const page = await webClient.getHtmlFromYouTubeWebsite('@LofiGirl/live');
@@ -123,7 +123,7 @@ Messages arrive up to `pollIntervalMs` after they are sent, 3 seconds by default
 A connected connection keeps a timer running. Call `disconnect()` when done, including in your signal handlers:
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -133,7 +133,7 @@ process.once('SIGTERM', () => void connection.disconnect());
 
 ## `require()` fails
 
-The package is an ES module. Use `import`, from an `.mjs` file or a package with `"type": "module"`. From CommonJS, use `await import('youtubelive')`.
+The package is an ES module. Use `import`, from an `.mjs` file or a package with `"type": "module"`. From CommonJS, use `await import('youtube-live')`.
 
 ## Reporting a problem
 

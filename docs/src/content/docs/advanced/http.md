@@ -20,7 +20,7 @@ Every connection owns a `YouTubeHttpClient`, available as `connection.webClient`
 Changing `clientHeaders` after construction affects later requests:
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -38,7 +38,7 @@ connection.webClient.clientHeaders['Accept-Language'] = 'ja-JP,ja;q=0.9';
 Everything else is Got's: `agent`, `timeout`, `retry`, `hooks`, `http2`, `dnsLookup`, and so on.
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl', {
     webClientOptions: {
@@ -62,7 +62,7 @@ Retries are Got's defaults unless `webClientOptions.retry` says otherwise. Got d
 The cookie jar is a plain name-to-value store. It is seeded from the `Cookie` entry of the default headers (`SOCS=CAI`, which marks YouTube's cookie notice as answered), stores whatever YouTube sets, and sends everything back on every request. Cookies are not scoped by domain or path, because the client only talks to YouTube.
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 await connection.fetchLiveInfo();
@@ -73,7 +73,7 @@ console.log(Object.keys(connection.webClient.cookieJar.store));
 To start with different cookies, replace the default header:
 
 ```ts
-import { getWebConfig, YouTubeLiveConnection } from 'youtubelive';
+import { getWebConfig, YouTubeLiveConnection } from 'youtube-live';
 
 const headers = getWebConfig().DEFAULT_HTTP_CLIENT_HEADERS;
 
@@ -101,7 +101,7 @@ Three headers are derived from the context on each InnerTube request: `X-Youtube
 | `request(params)` | The method both use: merges headers and params, builds the URL from `host` and `path`, and calls Got. |
 
 ```ts
-import { getWebConfig, YouTubeHttpClient } from 'youtubelive';
+import { getWebConfig, YouTubeHttpClient } from 'youtube-live';
 
 const webClient = new YouTubeHttpClient(getWebConfig());
 const page = await webClient.getHtmlFromYouTubeWebsite('@LofiGirl/live');

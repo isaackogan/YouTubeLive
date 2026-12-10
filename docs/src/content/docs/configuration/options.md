@@ -43,7 +43,7 @@ Nested objects in `webConfigOverrides` are replaced, not recursively merged. Sup
 ## Example
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl', {
     processInitialData: false,

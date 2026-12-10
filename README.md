@@ -17,7 +17,7 @@ Tracked events include [Chat Messages](https://ytlc.docs.isaackogan.com/events/c
 [Gifts](https://ytlc.docs.isaackogan.com/events/monetization/#gift), [Polls](https://ytlc.docs.isaackogan.com/events/display/#poll-update), [Reactions](https://ytlc.docs.isaackogan.com/events/chat/#reaction) and [Deleted Messages](https://ytlc.docs.isaackogan.com/events/moderation/#message-deleted).
 
 [![Discord](https://img.shields.io/discord/977648006063091742?logo=discord&label=TikTokLive%20Discord&labelColor=%23171717&color=%231877af)](https://discord.gg/e2XwPNTBBr)
-![Downloads](https://img.shields.io/npm/dw/youtubelive?style=flat&color=0274b5&alt=1)
+![Downloads](https://img.shields.io/npm/dw/youtube-live?style=flat&color=0274b5&alt=1)
 ![Stars](https://img.shields.io/github/stars/isaackogan/YouTubeLive?style=flat&color=0274b5&alt=1)
 ![Issues](https://img.shields.io/github/issues/isaackogan/YouTubeLive?style=flat&color=0274b5&alt=1)
 ![Forks](https://img.shields.io/github/forks/isaackogan/YouTubeLive?style=flat&color=0274b5&alt=1)
@@ -46,14 +46,14 @@ Tracked events include [Chat Messages](https://ytlc.docs.isaackogan.com/events/c
 1. Install the package via NPM
 
 ```bash
-npm i youtubelive
+npm i youtube-live
 ```
 
 2. Create your first YouTube LIVE chat connection
 
 ```ts
 // Handle of a channel that is currently live
-import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtube-live';
 
 const channel = '@LofiGirl';
 
@@ -84,7 +84,7 @@ connection.on(ChatEvent.SUPER_CHAT, data => {
 3. Or just check whether a channel is live
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -107,7 +107,7 @@ To create a new `YouTubeLiveConnection` object the following parameters can be s
 #### Example Options
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl', {
     processInitialData: false,
@@ -165,7 +165,7 @@ function that takes a single arguments object, including the `webClient` to call
 ### Example Usage
 
 ```ts
-import { RouteConfig, YouTubeLiveConnection } from 'youtubelive';
+import { RouteConfig, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -183,7 +183,7 @@ Assign a function with the same signature to replace a route for every connectio
 to cache pages, log requests, or send them through another client:
 
 ```ts
-import { RouteConfig } from 'youtubelive';
+import { RouteConfig } from 'youtube-live';
 
 const fetchLiveChat = RouteConfig.fetchLiveChat;
 
@@ -247,7 +247,7 @@ Two runnable examples are in [`examples/`](https://github.com/isaackogan/YouTube
 ### Retrieve Live Info
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 const liveInfo = await connection.fetchLiveInfo();
@@ -264,7 +264,7 @@ if (liveInfo.isLive) {
 ### Wait Until Live
 
 ```ts
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -277,7 +277,7 @@ await connection.connect();
 Nothing reconnects on its own. After a connection fails or a stream ends, wait for the channel to be live and connect again:
 
 ```ts
-import { ControlEvent, YouTubeLiveConnection } from 'youtubelive';
+import { ControlEvent, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -294,7 +294,7 @@ await connection.connect();
 ### Track Super Chats and Memberships
 
 ```ts
-import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
@@ -323,7 +323,7 @@ so one agent covers the pages and the chat:
 
 ```ts
 import { HttpsProxyAgent } from 'https-proxy-agent';
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl', {
     webClientOptions: {
@@ -347,7 +347,7 @@ key or a quota.
 
 ### How do I read YouTube live chat messages in Node.js?
 
-Install with `npm i youtubelive`, create a `YouTubeLiveConnection` with the channel's `@handle`, and
+Install with `npm i youtube-live`, create a `YouTubeLiveConnection` with the channel's `@handle`, and
 listen for `ChatEvent.CHAT`. See [Getting Started](#getting-started) above; it takes about ten lines of code.
 
 ### How do I check if a YouTube channel is live?

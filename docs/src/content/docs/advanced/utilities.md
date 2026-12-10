@@ -16,7 +16,7 @@ These are exported from the package root alongside the connection.
 | `getTimestampDate(timestampUsec)` | A `Date` from a microsecond timestamp string, or `null`. |
 
 ```ts
-import { getAuthorRoles, getMessageText, getTimestampDate } from 'youtubelive';
+import { getAuthorRoles, getMessageText, getTimestampDate } from 'youtube-live';
 
 console.log(getMessageText({ runs: [{ text: 'hi ' }, { emoji: { emojiId: '🎄' } }] }));
 console.log(getAuthorRoles([{ liveChatAuthorBadgeRenderer: { icon: { iconType: 'MODERATOR' } } }]).isModerator);
@@ -34,7 +34,7 @@ console.log(getTimestampDate('1796865103151587')?.toISOString());
 | `isVideoId(value)` | Whether a string has the form of a video ID. |
 
 ```ts
-import { getLivePagePath, validateAndNormalizeChannel } from 'youtubelive';
+import { getLivePagePath, validateAndNormalizeChannel } from 'youtube-live';
 
 const target = validateAndNormalizeChannel('https://www.youtube.com/@LofiGirl/streams');
 console.log(target, getLivePagePath(target));
@@ -55,7 +55,7 @@ console.log(target, getLivePagePath(target));
 Use these to parse a page you fetched some other way, for example from a headless browser or a cache:
 
 ```ts
-import { parseLivePage } from 'youtubelive';
+import { parseLivePage } from 'youtube-live';
 
 const response = await fetch('https://www.youtube.com/@LofiGirl/live', {
     headers: { 'Accept-Language': 'en-US', Cookie: 'SOCS=CAI' }

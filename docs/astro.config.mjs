@@ -31,7 +31,7 @@ export default defineConfig({
       favicon: '/favicon.svg',
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/isaackogan/YouTubeLive' },
-        { icon: 'npm', label: 'npm', href: 'https://www.npmjs.com/package/youtubelive' },
+        { icon: 'npm', label: 'npm', href: 'https://www.npmjs.com/package/youtube-live' },
         { icon: 'discord', label: 'Discord', href: 'https://discord.gg/e2XwPNTBBr' },
       ],
       editLink: { baseUrl: 'https://github.com/isaackogan/YouTubeLive/edit/master/docs/' },

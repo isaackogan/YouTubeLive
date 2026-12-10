@@ -17,7 +17,7 @@ npm install https-proxy-agent
 
 ```ts
 import { HttpsProxyAgent } from 'https-proxy-agent';
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl', {
     webClientOptions: {
@@ -40,7 +40,7 @@ An agent belongs to the connection it was given to. To spread channels over seve
 
 ```ts
 import { HttpsProxyAgent } from 'https-proxy-agent';
-import { YouTubeLiveConnection } from 'youtubelive';
+import { YouTubeLiveConnection } from 'youtube-live';
 
 const proxies = ['http://proxy-1.example.com:8080', 'http://proxy-2.example.com:8080'];
 const channels = ['@LofiGirl', '@NASA', '@SkyNews'];

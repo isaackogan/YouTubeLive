@@ -8,7 +8,7 @@ sidebar:
 Use `connection.on(ChatEvent.NAME, handler)` for what happens in the chat and `ControlEvent.NAME` for connection notifications. Enum values and their string aliases identify the same listener.
 
 ```ts
-import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtubelive';
+import { ChatEvent, getMessageText, YouTubeLiveConnection } from 'youtube-live';
 
 const connection = new YouTubeLiveConnection('@LofiGirl');
 
